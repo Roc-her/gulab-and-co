@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160" fill="none" aria-hidden="true">
+  <g stroke="#C5A46D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 8 L60 28 M48 14 L60 8 L72 14 M52 22 L60 18 L68 22 M56 26 L60 24 L64 26"/>
+    <path d="M60 18 L60 32 M54 32 L66 32 M58 32 L58 38 M62 32 L62 38"/>
+    <rect x="54" y="38" width="12" height="10" rx="1"/>
+    <text x="60" y="62" text-anchor="middle" fill="#fff" font-family="Georgia, serif" font-size="11" font-weight="600" letter-spacing="1">GULAB</text>
+    <text x="60" y="76" text-anchor="middle" fill="#fff" font-family="Georgia, serif" font-size="11" font-weight="600">&amp; CO</text>
+    <text x="60" y="90" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="5" letter-spacing="2.5">BUYERS AGENTS</text>
+    <circle cx="60" cy="108" r="5"/>
+    <path d="M60 113 L60 128"/>
+    <path d="M55 128 L65 128 L65 136 L58 136"/>
+    <path d="M57 122 Q60 118 63 122"/>
+  </g>
+</svg>

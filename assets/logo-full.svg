@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" fill="none" aria-label="Gulab and Co Buyers Agents">
+  <g stroke="#C5A46D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 8 C94 20, 88 22, 88 30 C88 38, 94 40, 100 32 C106 40, 112 38, 112 30 C112 22, 106 20, 100 8Z"/>
+    <path d="M100 24 L100 42"/>
+    <path d="M94 36 L100 30 L106 36 L104 44 L96 44 Z"/>
+    <circle cx="100" cy="56" r="5"/>
+    <path d="M100 61 L100 76"/>
+    <path d="M94 76 L106 76 L106 84 L96 84 Z"/>
+    <path d="M96 68 C100 63, 104 68"/>
+  </g>
+  <text x="100" y="58" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Playfair Display', serif" font-size="22" font-weight="600" letter-spacing="3">GULAB</text>
+  <text x="100" y="78" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Playfair Display', serif" font-size="22" font-weight="600" letter-spacing="1">&amp; CO</text>
+  <text x="100" y="96" text-anchor="middle" fill="#C5A46D" font-family="Arial, Montserrat, sans-serif" font-size="8" letter-spacing="4">BUYERS AGENTS</text>
+</svg>
