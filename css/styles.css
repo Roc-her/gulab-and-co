@@ -3,6 +3,8 @@
 :root {
   --gold: #C5A46D;
   --gold-light: #D6B98A;
+  --gold-script-dark-bg: #C5A46D;
+  --gold-script-light-bg: #7A5F2E;
   --dark: #111111;
   --dark-green: #1a2a1f;
   --cream: #F9F9F7;
@@ -97,10 +99,25 @@ ul { list-style: none; }
 
 .script-accent {
   font-family: var(--font-script);
-  color: var(--gold);
+  color: var(--gold-script-dark-bg);
   font-weight: 400;
   font-size: 1.35em;
   line-height: 1;
+}
+
+/* Script lines on cream/stone sections — darker gold for readability */
+.features-premium .script-accent,
+.services-preview .script-accent,
+.about-profile .script-accent,
+.regions-panel .script-accent,
+.contact-page .script-accent,
+.services-page .script-accent,
+.process-page .script-accent,
+.page-section--cream .script-accent {
+  color: var(--gold-script-light-bg);
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.7),
+    0 2px 12px rgba(122, 95, 46, 0.15);
 }
 
 /* ── Buttons ── */
