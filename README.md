@@ -2,19 +2,29 @@
 
 Luxury editorial website for **Gulab & Co Buyers Agents** — Gold Coast & Australia wide.
 
-**Live site:** Deploy via Netlify (see below)  
-**Domain:** [www.gulabandco.com.au](https://www.gulabandco.com.au)
+**Live site:** [gulab-and-co.vercel.app](https://gulab-and-co.vercel.app)
 
 ## Pages
 
-| Page | File |
-|------|------|
-| Home | `index.html` |
-| About | `about.html` |
-| Services | `services.html` |
-| Process | `process.html` |
-| Contact | `contact.html` |
-| Thank you | `thank-you.html` |
+| Page | URL |
+|------|-----|
+| Home | `/` |
+| About | `/about` |
+| Services | `/services` |
+| Process | `/process` |
+| Contact | `/contact` |
+
+## Download & run locally
+
+```powershell
+git clone https://github.com/YOUR_USERNAME/gulab-and-co.git
+cd gulab-and-co
+.\dev.ps1
+```
+
+Or without git: download the repo as ZIP from GitHub → **Code** → **Download ZIP**.
+
+Preview opens at `http://localhost:3000`
 
 ## Brand
 
@@ -24,48 +34,33 @@ Luxury editorial website for **Gulab & Co Buyers Agents** — Gold Coast & Austr
 | Dark | `#111111` |
 | Accent | `#D6B98A` |
 
-## Contact Form
+## Deploy to Vercel
 
-The discovery call form uses **Netlify Forms**. After deploy:
-
-1. Log in to [Netlify](https://app.netlify.com)
-2. Open your site → **Forms** → `discovery-call`
-3. Set up email notifications to `hello@gulabandco.com.au`
-
-Submissions redirect to `/thank-you.html`.
-
-## Preview Locally
-
-```bash
+```powershell
 cd gulab-and-co
-npx serve .
+.\deploy-vercel.ps1
 ```
 
-Open `http://localhost:3000`
+Or: `npx vercel deploy --prod --yes`
 
-> Note: Form submissions only work when deployed to Netlify.
+## Push to GitHub (share with others)
 
-## Deploy to Netlify
+One-time setup:
 
-### Option A — Drag & drop
-1. Zip the `gulab-and-co` folder
-2. Go to [app.netlify.com/drop](https://app.netlify.com/drop)
-3. Drop the zip file
-
-### Option B — CLI
-```bash
-cd gulab-and-co
-npx netlify-cli deploy --prod --dir=.
+```powershell
+gh auth login
+.\setup-github.ps1
 ```
 
-### Connect custom domain
-1. Netlify → **Domain management** → Add `gulabandco.com.au`
-2. Update DNS at your registrar (Netlify provides records)
-3. Enable HTTPS (automatic)
+This creates a **public** repo and pushes the full site so others can view, clone, and download it.
 
-## Social Media
+## Contact form
 
-Update URLs in `js/site-config.js` once accounts are created:
+The discovery call form uses **Netlify Forms**. On Vercel, form submissions need [Netlify](https://www.netlify.com), [Formspree](https://formspree.io), or similar. Phone and email links work everywhere.
+
+## Social media
+
+Update URLs in `js/site-config.js`:
 
 - Instagram: `@gulabandco_buyersagents`
 - Facebook: `gulabandco.buyersagents`
