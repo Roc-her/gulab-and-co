@@ -3,8 +3,6 @@
 :root {
   --gold: #C5A46D;
   --gold-light: #D6B98A;
-  --gold-script-dark-bg: #C5A46D;
-  --gold-script-light-bg: #7A5F2E;
   --dark: #111111;
   --dark-green: #1a2a1f;
   --cream: #F9F9F7;
@@ -15,7 +13,9 @@
   --text-dark-muted: #5a5a5a;
   --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
   --font-sans: "Montserrat", "Segoe UI", sans-serif;
-  --font-script: "Pinyon Script", cursive;
+  --font-accent: var(--font-serif);
+  --gold-accent-dark-bg: #E8D5A8;
+  --gold-accent-light-bg: #6B5428;
   --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --header-h: 80px;
@@ -98,26 +98,40 @@ ul { list-style: none; }
 .heading-serif--sm { font-size: clamp(1.25rem, 2vw, 1.6rem); }
 
 .script-accent {
-  font-family: var(--font-script);
-  color: var(--gold-script-dark-bg);
-  font-weight: 400;
-  font-size: 1.35em;
-  line-height: 1;
+  font-family: var(--font-accent);
+  font-style: italic;
+  font-weight: 500;
+  color: var(--gold-accent-dark-bg);
+  font-size: 1.02em;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
 }
 
-/* Script lines on cream/stone sections — darker gold for readability */
+/* Accent lines on dark/image backgrounds */
+.hero-cinematic .script-accent,
+.page-hero--cinematic .script-accent,
+.about-teaser .script-accent,
+.cta-premium .script-accent,
+.process-diff .script-accent,
+.process-preview .script-accent {
+  color: var(--gold-accent-dark-bg);
+  text-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.85),
+    0 4px 18px rgba(0, 0, 0, 0.55);
+}
+
+/* Accent lines on cream/stone sections */
 .features-premium .script-accent,
 .services-preview .script-accent,
+.trust-bridge .script-accent,
 .about-profile .script-accent,
 .regions-panel .script-accent,
 .contact-page .script-accent,
 .services-page .script-accent,
 .process-page .script-accent,
 .page-section--cream .script-accent {
-  color: var(--gold-script-light-bg);
-  text-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.7),
-    0 2px 12px rgba(122, 95, 46, 0.15);
+  color: var(--gold-accent-light-bg);
+  text-shadow: none;
 }
 
 /* ── Buttons ── */

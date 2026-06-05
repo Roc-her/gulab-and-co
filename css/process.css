@@ -7,7 +7,7 @@
 
 .process-page .process-steps {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 22px;
   align-items: stretch;
 }
@@ -211,10 +211,12 @@
 }
 
 .process-diff .diff-card__hook {
-  font-family: var(--font-script);
-  font-size: clamp(1.1rem, 1.8vw, 1.3rem);
-  line-height: 1.2;
-  color: color-mix(in srgb, var(--gold) 88%, #E8E4DC);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1rem, 1.6vw, 1.15rem);
+  line-height: 1.35;
+  color: var(--gold-accent-dark-bg);
   margin: 0 0 14px;
 }
 
@@ -244,10 +246,6 @@
 }
 
 @media (max-width: 1024px) {
-  .process-page .process-steps {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
   .process-diff .diff-grid {
     grid-template-columns: repeat(2, 1fr);
   }
